@@ -409,77 +409,11 @@ section {
     color: var(--primary-color);
 }
 
-.current-role {
-    padding: 40px 45px;
-    border-radius: 24px;
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-}
-
-.current-role-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 20px;
-}
-
-.current-role-badge {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--bg-color);
-    background-color: var(--primary-color);
-    padding: 4px 12px;
-    border-radius: 999px;
-    white-space: nowrap;
-}
-
-.current-role-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 0;
-    margin: 0;
-}
-
-.current-role-list li {
-    position: relative;
-    padding-left: 22px;
-    color: var(--secondary-color);
-    font-size: 15px;
+.exp-desc {
+    font-size: 14px;
     line-height: 1.6;
-}
-
-.current-role-list li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 10px;
-    width: 8px;
-    height: 8px;
-    border-radius: 2px;
-    background-color: var(--primary-color);
-}
-
-.current-role-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.current-role-tags span {
-    font-size: 13px;
-    color: var(--text-color);
-    border: 1px solid var(--border-color);
-    padding: 5px 12px;
-    border-radius: 999px;
-}
-
-@media (max-width: 575px) {
-    .current-role {
-        padding: 28px 24px;
-    }
+    color: var(--secondary-color);
+    margin-top: 4px;
 }
 
 .experience-divider {
